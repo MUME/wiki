@@ -8,6 +8,8 @@ tags:
 
 Powwow has largely been superseded by more actively maintained clients such as [Tintin++](./Tintin++.md), [TinyFugue](./TinyFugue.md), and [Pandora](./Pandora.md), but veteran players who learned on it may still use it.
 
+Powwow version 2.0.0 was released on GitHub in December 2026, including a Windows version that can replace PowTTY.
+
 ## See also
 
 - [Pandora](./Pandora.md) — A graphical MUME client with mapper support.
