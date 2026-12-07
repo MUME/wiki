@@ -3,6 +3,7 @@ import { useData, withBase } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import NotFound from './NotFound.vue'
 import CookieConsent from './components/CookieConsent.vue'
+import RecentContributions from './components/RecentContributions.vue'
 
 const { Layout } = DefaultTheme
 const { frontmatter } = useData()
@@ -26,6 +27,9 @@ const { frontmatter } = useData()
     </template>
     <template #doc-footer-before>
       <p><a :href="withBase('/pages/Contributing')">Contribute with Pages CMS or GitHub</a></p>
+    </template>
+    <template #home-features-after>
+      <RecentContributions />
     </template>
     <template #layout-bottom>
       <CookieConsent />
