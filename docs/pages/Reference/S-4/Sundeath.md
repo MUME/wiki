@@ -19,4 +19,6 @@ Trolls don't sundie:
 These deaths are "permanent" and reduce the character to
 [level](./Level.md) one.
 
+Sundeath adds to your [XP reservoir](./XP_Reservoir.md) debt and clears any XP surplus.
+
 See also: [Reborn](./Reborn.md)

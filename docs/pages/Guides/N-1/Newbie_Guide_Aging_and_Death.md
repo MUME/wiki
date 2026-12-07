@@ -139,7 +139,8 @@ roots, or being backstabed by an assassin. You have the following
 penalties from dying that way.
 
 - lose xp, usually enough to drop you one level, the amount can vary
-  from the level of mob that killed you
+  from the level of mob that killed you; lost xp goes into your
+  [XP reservoir](./XP_Reservoir.md) and can be recovered by grouping
 - your age is reset back to newbie/starting age (it's a free age reset,
   other then the... well dying part)
 
@@ -149,7 +150,8 @@ This is when another player kills you, for example an \*orc\* or
 \*troll\*. Not a mob death.
 
 - lose xp, but often much less then a mob death, sometimes will not drop
-  you a level
+  you a level; [XP surplus](./XP_Reservoir.md) absorbs the loss first, and xp
+  transferred to your killer is not recoverable
 - lose war points if you had any, and possibly grant war points to your
   opponent(s)
 - does not reset age to newbie/starting age
