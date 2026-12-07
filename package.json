@@ -10,7 +10,7 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@vitejs/plugin-vue": "^6.1.1",
     "playwright": "^1.65.2",
     "vitepress": "^1.6.3",
