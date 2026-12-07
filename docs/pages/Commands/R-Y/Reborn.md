@@ -18,4 +18,6 @@ If you died to what looks like a [bug](./Bug.md), don't use the
 'reborn' command, or the [Valar](./Ainur.md) won't be able to
 reimburse you.
 
+Reborn also resets your [XP reservoir](./XP_Reservoir.md) and any XP surplus; it is an optional fresh start, not required to recover lost XP.
+
 See also: [Sundeath](./Sundeath.md), [Troll](./Troll.md)

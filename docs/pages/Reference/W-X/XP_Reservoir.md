@@ -25,6 +25,6 @@ Grouping also builds an **XP surplus**, up to one level's worth of XP. Surplus i
 
 ## Trophy and reborn
 
-Recovering XP no longer requires resetting your trophy. Trolls and Istari may still choose to [reborn](./Reborn.md), which resets both trophy and reservoir; it is an optional fresh start.
+Recovering XP no longer requires resetting your trophy. Newly sundead Trolls may still choose to [reborn](./Reborn.md), which resets both trophy and reservoir; it is an optional fresh start.
 
 See also: [Experience](./Experience.md), [Death](./Death.md)
