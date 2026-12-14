@@ -57,7 +57,7 @@ Finesse
 - [Envenom](./Envenom.md)
 - [Pick](./Pick.md)
 - [Search](./Search.md)
-- [Steal](./Steal.md)
+- [Intuition](./Intuition.md)
 
 ## [Warrior](./Warrior.md)
 

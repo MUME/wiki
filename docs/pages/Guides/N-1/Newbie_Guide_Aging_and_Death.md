@@ -139,8 +139,10 @@ roots, or being backstabed by an assassin. You have the following
 penalties from dying that way.
 
 - lose xp, usually enough to drop you one level, the amount can vary
-  from the level of mob that killed you; lost xp goes into your
-  [XP reservoir](./XP_Reservoir.md) and can be recovered by grouping
+  from the level of mob that killed you; your
+  [XP Shield](./XP_Reservoir.md) absorbs the loss first, and any lost xp
+  it cannot cover goes into your [XP Reservoir](./XP_Reservoir.md) and
+  can be recovered by grouping
 - your age is reset back to newbie/starting age (it's a free age reset,
   other then the... well dying part)
 
@@ -150,8 +152,8 @@ This is when another player kills you, for example an \*orc\* or
 \*troll\*. Not a mob death.
 
 - lose xp, but often much less then a mob death, sometimes will not drop
-  you a level; [XP surplus](./XP_Reservoir.md) absorbs the loss first, and xp
-  transferred to your killer is not recoverable
+  you a level; your [XP Shield](./XP_Reservoir.md) absorbs the loss first,
+  and xp transferred to your killer is permanently lost
 - lose war points if you had any, and possibly grant war points to your
   opponent(s)
 - does not reset age to newbie/starting age
@@ -412,13 +414,15 @@ magically turns you into a statue of stone. This type of death resets
 your character back to newbie/starting age and back to LEVEL ONE. No
 matter what level you were before the **sundeath**. You do gain an
 achievement of sundeath, and it keeps track of how many times you
-sundied.
+sundied. Sundeath also clears your [XP Shield](./XP_Reservoir.md), which
+cannot protect you against it, and adds the lost xp to your
+[XP Reservoir](./XP_Reservoir.md), so you can recover it by grouping.
 
 Think about the Hobbit when Gandalf helped keep the trolls busy until
 the sun came up, making 3 statues.
 
-You also have the option as a troll to reset your trophy and xp after
-you sundie. At level 7 or 8, sundeath isn't really a big deal... After
+You also have the option as a troll to [reborn](./Reborn.md) after you
+sundie, which resets your trophy and sets your Reservoir and Shield to 0. At level 7 or 8, sundeath isn't really a big deal... After
 level 26, it can be very frustrating. Trolls gain many other benefits
 due to this very scary type of death in the game.
 

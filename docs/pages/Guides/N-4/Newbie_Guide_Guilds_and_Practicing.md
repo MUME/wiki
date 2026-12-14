@@ -281,7 +281,7 @@ description of what each skill can do for you.
   thorns
 - Search: search for hidden objects and exits and secret door names
 - Sneak: move from room to room unseen, avoiding a mob seeing you
-- Steal: steal coins and maybe small objects from mobs (not players)
+- Intuition: passive skill that reveals others' inventories, fatigue, ability targets, and whether they noticed you sneaking or hiding (replaced steal)
 
 **For Mage and Cleric Spells please check out:**
 

@@ -22,10 +22,8 @@ them combined with his extraordinary stealth makes him a deadly opponent.
 | [attack](./Attack.md) | 2 | Normal |
 | [dodge](./Dodge.md) | 3 | Hard |
 | [hide](./Hide.md) | 3 | Normal |
+| [intuition](./Intuition.md) | 3 | Normal |
 | [pick](./Pick.md) | 1 | Normal |
 | [piercing weapons](./Piercing_weapons.md) | 6 | Normal |
 | [search](./Search.md) | 1 | Normal |
 | [sneak](./Sneak.md) | 3 | Hard |
-| Skill | Sessions | Difficulty |
-|-------|----------|------------|
-| [steal](./Steal.md) | 3 | Normal |
