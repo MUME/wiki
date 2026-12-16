@@ -129,7 +129,7 @@ inventory (oddly except for its saddle).
 `> unsaddle mule all (makes the mule drop everything it is carrying, except its saddle)`
 
 This is the only way (except for renting or killing the mount or using
-the steal skill) to get items from your mount's inventory. So to get
+the steal command) to get items from your mount's inventory. So to get
 individual items, use unsaddle all, get all and then give everything you
 don't need back to the mount.
 

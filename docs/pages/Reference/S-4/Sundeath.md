@@ -16,9 +16,11 @@ Trolls don't sundie:
 - Without link, in sunlit areas, when not affected by
   [Noquit](./Noquit.md) or [Novoid](./Novoid.md).
 
-These deaths are "permanent" and reduce the character to
+These deaths reduce the character to
 [level](./Level.md) one.
 
-Sundeath adds to your [XP reservoir](./XP_Reservoir.md) debt and clears any XP surplus.
+Sundeath completely clears your [XP Shield](./XP_Reservoir.md), which cannot
+protect against it, and adds a severe loss to your
+[XP Reservoir](./XP_Reservoir.md).
 
 See also: [Reborn](./Reborn.md)

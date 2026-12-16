@@ -22,8 +22,8 @@ them combined with his extraordinary stealth makes him a deadly opponent.
 | [attack](./Attack.md) | 11 | Normal |
 | [dodge](./Dodge.md) | 5 | Hard |
 | [hide](./Hide.md) | 11 | Normal |
+| [intuition](./Intuition.md) | 3 | Normal |
 | missile weapons | 11 | Normal |
 | [pick](./Pick.md) | 1 | Normal |
 | [piercing weapons](./Piercing_weapons.md) | 12 | Normal |
 | [search](./Search.md) | 16 | Normal |
-| [steal](./Steal.md) | 3 | Normal |

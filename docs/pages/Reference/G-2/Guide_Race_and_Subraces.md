@@ -604,7 +604,7 @@ they can suffer one of the greatest penalties in the entire game,
 - They can not practice these Ranger skills: Bandage, Command,
   Leadership, Ride.
 - They can not practice these Thief skills: Attack, Backstab, Dodge,
-  Envenom, Hide, Missile, Pick, Piercing, Sneak, Steal.
+  Envenom, Hide, Missile, Pick, Piercing, Sneak, Intuition.
 - They have the ability to see in the dark without a light source.
 - They suffer tremendous damage under sunlight, and can suffer
   **Sundeath**, which resets the troll back to level 1 from **ANY**
