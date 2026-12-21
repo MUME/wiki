@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.66.0",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "playwright": "^1.65.2",
     "vitepress": "^1.6.3",
     "yaml": "^2.9.1"
